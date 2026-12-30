@@ -1,129 +1,22 @@
-<h1 align="center">Hello, I'm Ahmed Tarek</h1>
-<h3 align="center">Data Scientist & Machine Learning Engineer</h3>
-<p align="center">
-Python | R | SQL | Tableau | Power BI | Predictive Analytics & AI
-</p>
-<p align="center">
-Certified by <strong>Google</strong>, <strong>IBM</strong>, & <strong>DeepLearning.AI</strong>
-</p>
+# Ahmed Tarek
 
-<div align="center">
+AI Engineer in Cairo, Egypt. I build machine learning and LLM applications and take them from a notebook to something people can run: an API, a container, a dashboard.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-tarek-mel)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20My%20Work-1E90FF?style=flat&logo=google-chrome&logoColor=white)](https://ahmedtarek-mel.github.io/ahmed-portfolio/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ahmedtarekmel@gmail.com)
+**What I work with**
 
-</div>
+- LLM applications: retrieval-augmented generation (RAG) over Arabic documents, multi-agent workflows
+- Machine learning and computer vision: scikit-learn, XGBoost, PyTorch, TensorFlow, OpenCV, MediaPipe
+- Shipping it: Python, FastAPI, Docker, MLflow, Prefect, SQL
+- AI applied to security monitoring
 
----
+**Projects**
 
-## About Me
+| Project | What it does | Built with |
+|---|---|---|
+| [Prime Brief](https://github.com/ahmedtarek-mel/prime-brief) | A team of agents that researches a topic and writes a short report | CrewAI, Gemini, Streamlit |
+| [Vigilance AI](https://github.com/ahmedtarek-mel/Vigilance-AI) | Detects driver drowsiness from the webcam, inside the browser ([demo](https://ahmedtarek-mel.github.io/Vigilance-AI/web)) | TensorFlow.js, MediaPipe |
+| [ResuLens AI](https://github.com/ahmedtarek-mel/ResuLens-AI) | Compares a resume with a job description and shows the skill gaps | Sentence-Transformers, Flask |
+| [WatchTower](https://github.com/ahmedtarek-mel/WatchTower) | Network intrusion detection, from training to a served API | XGBoost, MLflow, FastAPI, Docker |
+| [Wuzzuf Market Pulse](https://github.com/ahmedtarek-mel/Wuzzuf-Job-Market-Analysis) | Collects and charts job posts from the Egyptian market | Python, Streamlit, Plotly |
 
-<img align="right" height="160" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding gif"/>
-
-I'm a dedicated **Data Scientist & Machine Learning Engineer** passionate about leveraging data to drive business growth and innovation. I blend technical expertise with analytical thinking to design solutions that transform raw information into impactful insights.
-
-- **Current Focus:** Predictive analytics, MLOps, and intelligent automation
-- **Core Strengths:** Machine Learning, Data Engineering, Business Insight Generation
-- **Ask me about:** Data Strategy, ML Modeling, and Analytical Storytelling
-- **Available for:** Data Science & Machine Learning opportunities
-
----
-
-## Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [**WatchTower**](https://github.com/ahmedtarek-mel/WatchTower) | Production MLOps pipeline for Network Intrusion Detection (99.87% accuracy) | XGBoost, FastAPI, Docker, MLflow, Prefect |
-| [**Prime Brief**](https://prime-brief.streamlit.app/) | Multi-agent AI research platform with autonomous agents | CrewAI, Google Gemini, LangChain, Streamlit |
-| [**Vigilance AI**](https://ahmedtarek-mel.github.io/Vigilance-AI/web) | Real-time driver drowsiness detection system | TensorFlow.js, MediaPipe, Computer Vision |
-| [**ResuLens AI**](https://resulens-ai.onrender.com) | Intelligent resume-to-job matching with semantic analysis | BERT, NLP, Flask, Sentence-Transformers |
-| [**Wuzzuf Market Pulse**](https://wuzzuf-job-market-analysis.streamlit.app/) | Real-time Egyptian job market analytics dashboard | Python, Streamlit, Plotly, GitHub Actions |
-
----
-
-## Tech Stack
-
-**Languages & Databases**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite"/>
-</div>
-
-**Machine Learning & Analytics**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="scikit-learn"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch"/>
-</div>
-
-**MLOps & DevOps**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github"/>
-</div>
-
-**Visualization & Tools**
-<div align="left">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" height="28" alt="tableau"/>
-  <img width="8"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" height="28" alt="Power BI"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode"/>
-</div>
-
----
-
-## GitHub Insights
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ahmedtarek-mel&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
----
-
-## Contribution Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedtarek-mel/ahmedtarek-mel/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedtarek-mel/ahmedtarek-mel/output/pacman-contribution-graph.svg">
-  <img alt="Contribution Graph" src="https://raw.githubusercontent.com/ahmedtarek-mel/ahmedtarek-mel/output/pacman-contribution-graph.svg">
-</picture>
-
----
-
-## Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-tarek-mel)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20My%20Work-1E90FF?style=flat&logo=google-chrome&logoColor=white)](https://ahmedtarek-mel.github.io/ahmed-portfolio/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ahmedtarekmel@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-*"From raw data to production."*
-
-</div>
+**Contact:** [LinkedIn](https://www.linkedin.com/in/ahmed-tarek-mel) · [Portfolio](https://ahmedtarek-mel.github.io/ahmed-portfolio/) · [ahmedtarekmel@gmail.com](mailto:ahmedtarekmel@gmail.com)
